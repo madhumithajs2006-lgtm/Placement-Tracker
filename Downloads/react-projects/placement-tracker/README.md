@@ -1,5 +1,7 @@
 # 🎯 Placement Tracker
+## Live Demo
 
+🚀 https://placement-tracker-e1c65.web.app
 A modern Placement Tracker web application built using React and Firebase Firestore.
 
 This application helps students keep track of job and internship applications, monitor application status, and organize placement activities efficiently.
